@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite the dissertation below."
+title: "Statistical Analysis of Prices of Premix Fuel at the Pumps in Ghana"
+type: thesis
+authors:
+  - family-names: "Obeng Koranteng"
+    given-names: "Dominic"
+    affiliation: "University of Ghana"
+  - family-names: "Owusu Agyemang"
+    given-names: "Michael"
+    affiliation: "University of Ghana"
+  - family-names: "Ashong"
+    given-names: "Nunana Afia"
+    affiliation: "University of Ghana"
+year: 2022
+month: 11
+institution:
+  name: "University of Ghana, Department of Statistics and Actuarial Science"
+thesis-type: "BSc (Arts) dissertation"
+keywords:
+  - time series
+  - ARIMA
+  - logistic regression
+  - premix fuel
+  - petroleum pricing
+  - Ghana
+  - fisheries
+license: MIT

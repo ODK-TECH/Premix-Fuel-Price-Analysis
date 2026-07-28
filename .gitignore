@@ -1,0 +1,24 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+*.Rproj
+.Ruserdata
+*.Rcheck/
+.Renviron
+
+# Output
+figures/*.png
+!figures/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*~
+*.swp
