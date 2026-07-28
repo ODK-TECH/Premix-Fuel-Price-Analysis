@@ -21,7 +21,7 @@ which cost components drive a price change when one happens.
 | **Forecast** | 157 pesewas per litre, flat, January 2022 to December 2026 |
 | **Forecast accuracy** | Exact for January to May 2022, then wrong by 72 pesewas in June 2022 |
 
-Full dissertation: [`thesis/`](thesis/)
+Full dissertation: [`thesis/`](STATISTICAL ANALYSIS OF PRICES OF PREMIX FUEL AT THE PUMPS IN GHANA/)
 
 ---
 
