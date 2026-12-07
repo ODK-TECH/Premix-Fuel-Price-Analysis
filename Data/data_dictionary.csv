@@ -1,0 +1,8 @@
+variable,unit,definition,source,status
+premix_ex_pump,pesewas per litre,"NPA regulated ex-pump price of premix fuel (Ex-pump = ex-refinery + taxes + levies + margins, NPA Petroleum Products Pricing Guidelines 2024)",NPA price build-ups,2010-2021 not found; 1 point for 2025
+ex_refinery,pesewas per litre,Ex-refinery line of the NPA premix build-up,NPA price build-ups,not found
+margins,pesewas per litre,"Sum of distribution, marketing and other margins in the NPA premix build-up",NPA price build-ups,not found
+taxes_levies,pesewas per litre,Sum of taxes and levies in the NPA premix build-up,NPA price build-ups,not found
+exchange_rate,pesewas per US$,Monthly mean of Bank of Ghana daily interbank USDGHS mid rates,Bank of Ghana historical interbank FX rates,complete Jan 2010 to Oct 2026
+premix_consumption,metric tonnes,Monthly premix consumption,GSS StatsBank monthly fuel consumption,not reached
+premix_price_announced,pesewas per litre,"Premix price announced by the National Premix Secretariat, converted from GH₵ per imperial gallon (4.546 L)",News report,"1 point, unverified"
